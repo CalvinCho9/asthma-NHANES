@@ -1,0 +1,12 @@
+source("R/common.R")
+source("R/cohort.R")
+need_packages(c("curl", "xml2", "haven"))
+
+cohort <- build_cohort()
+write_result(cohort$audit, "codebook_audit")
+write_result(participant_flow(cohort$data), "participant_flow")
+write_result(missingness_table(cohort$data), "exclusion_reasons")
+counts <- feasibility_table(cohort$data)
+write_result(counts, "feasibility")
+print(counts, row.names = FALSE)
+message("Feasibility checkpoint. Review results/feasibility.csv before proceeding.")

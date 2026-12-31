@@ -1,0 +1,21 @@
+"scope","model","description","n","cases","noncases","residual_df","formula","missing_income_imputed","imputations"
+"2001-23","primary","Primary ≥300",46483,999,45484,140,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-23","specificity","Among adults with asthma, ≥300 vs <300",3930,999,2931,139,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-23","all_asthma","All current asthma",46483,3930,42553,140,"asthma ~ income + time_2yr + age + sex + race + education + us_born",0,0
+"2001-23","lower_eos","Asthma with eosinophils <300",46483,2931,43552,140,"eos_low_300 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-23","primary_matched","Primary ≥300 on smoking + BMI sample",45664,985,44679,140,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-23","smoking_bmi","≥300, additionally adjusted for smoking and BMI",45664,985,44679,137,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born + smoking + bmi",0,0
+"2001-23","sensitivity_150","Sensitivity ≥150, pooled",46483,2528,43955,140,"eos_high_150 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-23","sensitivity_500","Sensitivity ≥500, pooled",46483,321,46162,140,"eos_high_500 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-23","interaction","Exploratory income × calendar time interaction",46483,999,45484,138,"eos_high_300 ~ income * time_2yr + age + sex + race + education +      us_born",0,0
+"2001-18","primary","Primary ≥300",41489,888,40601,125,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-18","specificity","Among adults with asthma, ≥300 vs <300",3369,888,2481,124,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-18","all_asthma","All current asthma",41489,3369,38120,125,"asthma ~ income + time_2yr + age + sex + race + education + us_born",0,0
+"2001-18","lower_eos","Asthma with eosinophils <300",41489,2481,39008,125,"eos_low_300 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-18","primary_matched","Primary ≥300 on smoking + BMI sample",40745,874,39871,125,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-18","smoking_bmi","≥300, additionally adjusted for smoking and BMI",40745,874,39871,122,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born + smoking + bmi",0,0
+"2001-18","sensitivity_150","Sensitivity ≥150, pooled",41489,2206,39283,125,"eos_high_150 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-18","sensitivity_500","Sensitivity ≥500, pooled",41489,285,41204,125,"eos_high_500 ~ income + time_2yr + age + sex + race + education +      us_born",0,0
+"2001-18","interaction","Exploratory income × calendar time interaction",41489,888,40601,123,"eos_high_300 ~ income * time_2yr + age + sex + race + education +      us_born",0,0
+"2001-23","imputed_income","Primary ≥300 with multiply imputed income",50929,1090,49839,NA,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born",4446,20
+"2001-18","imputed_income","Primary ≥300 with multiply imputed income",45204,965,44239,NA,"eos_high_300 ~ income + time_2yr + age + sex + race + education +      us_born",3715,20

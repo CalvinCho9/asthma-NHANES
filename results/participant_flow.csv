@@ -1,0 +1,9 @@
+"step","retained","excluded"
+"DEMO participants",103284,0
+"Adults age 20+",58010,45274
+"Known current asthma status",57786,224
+"Valid eosinophil count",50998,6788
+"Known income-to-poverty ratio",46525,4473
+"Positive component weight",46525,0
+"Complete main-model covariates",46483,42
+"Complete smoking and BMI",45664,819

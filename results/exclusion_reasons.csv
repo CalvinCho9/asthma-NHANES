@@ -1,0 +1,7 @@
+"scope","reason","all_adults","missing_among_all_adults","excluded_at_step"
+"2001-23","Missing asthma status",58010,224,224
+"2001-23","Missing eosinophils",58010,6812,6788
+"2001-23","Missing income",58010,5890,4473
+"2021-23","Missing asthma status",7809,42,42
+"2021-23","Missing eosinophils",7809,2051,2040
+"2021-23","Missing income",7809,1320,732

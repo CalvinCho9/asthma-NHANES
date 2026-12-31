@@ -1,0 +1,37 @@
+"year","condition","income","symptomatic","diagnosed","not_diagnosed","refused","not_ascertained","dont_know","missing","below_30"
+"2021","Diagnosed seasonal allergy","<1",1001,543,456,0,0,2,0,FALSE
+"2021","Diagnosed seasonal allergy","1 to <2",1810,904,903,0,0,3,0,FALSE
+"2021","Diagnosed seasonal allergy","2 to <4",3288,1698,1583,0,0,7,0,FALSE
+"2021","Diagnosed seasonal allergy",">=4",5482,3053,2413,0,0,16,0,FALSE
+"2021","Diagnosed eczema","<1",277,181,96,0,0,0,0,FALSE
+"2021","Diagnosed eczema","1 to <2",416,250,165,0,0,1,0,FALSE
+"2021","Diagnosed eczema","2 to <4",737,475,259,0,0,3,0,FALSE
+"2021","Diagnosed eczema",">=4",1140,819,311,0,0,10,0,FALSE
+"2021","Diagnosed food allergy","<1",252,156,96,0,0,0,0,FALSE
+"2021","Diagnosed food allergy","1 to <2",369,241,128,0,0,0,0,FALSE
+"2021","Diagnosed food allergy","2 to <4",675,407,267,0,0,1,0,FALSE
+"2021","Diagnosed food allergy",">=4",1060,673,386,0,0,1,0,FALSE
+"2024","Diagnosed seasonal allergy","<1",1246,685,559,0,0,2,0,FALSE
+"2024","Diagnosed seasonal allergy","1 to <2",2104,1063,1038,0,0,3,0,FALSE
+"2024","Diagnosed seasonal allergy","2 to <4",3799,1976,1814,0,0,9,0,FALSE
+"2024","Diagnosed seasonal allergy",">=4",5571,3030,2524,0,0,17,0,FALSE
+"2024","Diagnosed eczema","<1",304,198,105,0,0,1,0,FALSE
+"2024","Diagnosed eczema","1 to <2",531,346,181,0,0,4,0,FALSE
+"2024","Diagnosed eczema","2 to <4",785,547,235,0,0,3,0,FALSE
+"2024","Diagnosed eczema",">=4",1223,883,332,0,0,8,0,FALSE
+"2024","Diagnosed food allergy","<1",312,207,105,0,0,0,0,FALSE
+"2024","Diagnosed food allergy","1 to <2",470,291,179,0,0,0,0,FALSE
+"2024","Diagnosed food allergy","2 to <4",774,468,305,0,0,1,0,FALSE
+"2024","Diagnosed food allergy",">=4",1114,720,392,0,0,2,0,FALSE
+"Pooled","Diagnosed seasonal allergy","<1",2247,1228,1015,0,0,4,0,FALSE
+"Pooled","Diagnosed seasonal allergy","1 to <2",3914,1967,1941,0,0,6,0,FALSE
+"Pooled","Diagnosed seasonal allergy","2 to <4",7087,3674,3397,0,0,16,0,FALSE
+"Pooled","Diagnosed seasonal allergy",">=4",11053,6083,4937,0,0,33,0,FALSE
+"Pooled","Diagnosed eczema","<1",581,379,201,0,0,1,0,FALSE
+"Pooled","Diagnosed eczema","1 to <2",947,596,346,0,0,5,0,FALSE
+"Pooled","Diagnosed eczema","2 to <4",1522,1022,494,0,0,6,0,FALSE
+"Pooled","Diagnosed eczema",">=4",2363,1702,643,0,0,18,0,FALSE
+"Pooled","Diagnosed food allergy","<1",564,363,201,0,0,0,0,FALSE
+"Pooled","Diagnosed food allergy","1 to <2",839,532,307,0,0,0,0,FALSE
+"Pooled","Diagnosed food allergy","2 to <4",1449,875,572,0,0,2,0,FALSE
+"Pooled","Diagnosed food allergy",">=4",2174,1393,778,0,0,3,0,FALSE

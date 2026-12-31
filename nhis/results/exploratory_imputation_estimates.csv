@@ -1,0 +1,931 @@
+"imputation","analysis","condition","model","measure","income","estimate","variance","complete_df","n","cases","adults_with_imputed_income"
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0517126979067908,0.00137987453647165,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.06157693670751,0.00227794612522316,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.0317081489658285,0.00349380840873999,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.114850764215904,0.00063301378590186,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.0641925958399796,0.000777441734867524,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.0545295531186977,0.00153231578193843,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.145912887496661,0.0024561045784406,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-1.26385304839514,0.824929594283802,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-1.50521596042235,1.36279302998502,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",0.773246826320018,2.07489997387753,618,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0162572977284806,0.0013774118174451,614,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0183924632097502,0.00235138925456725,614,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.0751712097553888,0.00351407101501741,614,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.0938936149117909,0.000621935005391216,614,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.0782080331926469,0.000765571132101556,614,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.0761478656183224,0.00154860222959817,614,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.166407183725465,0.00240141662144381,614,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-0.391412519491297,0.798700213595108,614,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-0.442840085046337,1.36383000444252,614,30225,16067,6101
+1,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",1.80498864316246,2.01883143655462,614,30225,16067,6101
+1,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0246306152784728,0.000566063692097132,618,61600,30568,14079
+1,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.113256028941787,0.000991069005690462,618,61600,30568,14079
+1,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.108560907611042,0.00148398432580345,618,61600,30568,14079
+1,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.222324605353191,0.00648754483273182,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.345619343724325,0.00865148511481643,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.178394654482088,0.014762208925258,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.974906465280509,0.00257067410636698,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.761266145406714,0.00330111527888915,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.643045857534592,0.00538154474283681,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.803430382767908,0.0101038559529663,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-4.44678149119921,2.63271117970965,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-7.06547234829775,3.78042803591431,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-3.53885847734366,6.03322183911552,607,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.210214189091042,0.00643477115856079,603,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.320598345850744,0.00907699360450395,603,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.131247254790089,0.0148475996344133,603,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.959990292401932,0.00251895270943163,603,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.761209140134266,0.00322034110384208,603,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.657064196258749,0.00547599095865906,603,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.835807637297611,0.0099163655268605,603,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-4.15036678830405,2.5416888719286,603,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-6.45192686512225,3.83972810732218,603,6678,4571,1327
+1,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-2.55383395082247,5.78242689312844,603,6678,4571,1327
+1,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.0666824982200409,0.00164109564928633,618,61584,6769,14074
+1,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.14122155446163,0.00258422311961704,618,61584,6769,14074
+1,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.202395353903548,0.00373115728764121,618,61584,6769,14074
+1,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.0970938655907641,0.00597032911677547,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.18426226242597,0.0103251075758761,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.0616378059847194,0.0152473554841454,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.639415106069325,0.00299920769924137,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.544065028663878,0.00314819337798896,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.458491828059145,0.00642968280281374,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.578879954575871,0.0103487889881577,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-2.1863693280196,3.02751307719103,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-4.19648976598287,5.43150322530048,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-1.38115893719949,7.71840616892425,606,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.0687298673555597,0.00600587862149817,602,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.164172468998571,0.0102788742076895,602,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.0446961912975635,0.0153878861268273,602,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.625713599096306,0.00297139303686432,602,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.558664758051226,0.00314910152213211,602,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.46558622907231,0.00634621304271248,602,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.582108367257922,0.0103650462690769,602,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-1.53733647886416,3.00640199263768,602,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-3.7178354192575,5.34105638121023,602,6196,3922,1203
+1,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-0.996450240712266,7.69480044709909,602,6196,3922,1203
+1,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.0298216937645163,0.0016861401710194,618,61599,6263,14079
+1,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0897052888231171,0.00273803154952777,618,61599,6263,14079
+1,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.20075386567269,0.00395409305408223,618,61599,6263,14079
+1,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.048419947007939,0.000855458098145423,618,60600,15966,13415
+1,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.117833648769949,0.00147449463934996,618,60600,15966,13415
+1,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0512242287624543,0.00221444443094276,618,60600,15966,13415
+1,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.0141555748255271,0.00234043781483963,618,60600,4537,13415
+1,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.0208100427790385,0.00347149394017754,618,60600,4537,13415
+1,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.128073979146109,0.0053912792640768,618,60600,4537,13415
+1,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",-0.00447591743376274,0.00252645170141612,618,60600,3883,13415
+1,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0076763773232902,0.00441982647272612,618,60600,3883,13415
+1,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.162221811806843,0.00615423235844163,618,60600,3883,13415
+1,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.125732524672168,0.00208038658068786,618,60600,5274,13415
+1,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.277220806864303,0.00318909429962969,618,60600,5274,13415
+1,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.469742367876939,0.00424545044925285,618,60600,5274,13415
+1,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0192644910700675,0.000851039226820029,614,60600,15966,13415
+1,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0732907911659219,0.00148680808609927,614,60600,15966,13415
+1,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",-0.00869367885127579,0.00222012452231005,614,60600,15966,13415
+1,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",0.0122037271574523,0.00232147788031696,614,60600,4537,13415
+1,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",0.0616667938609319,0.00355597258028681,614,60600,4537,13415
+1,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.167225439281573,0.00548580768623862,614,60600,4537,13415
+1,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",0.0159394522949524,0.00253309882814665,614,60600,3883,13415
+1,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0396461162701703,0.00444316139435097,614,60600,3883,13415
+1,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.193297470504655,0.00618154993180543,614,60600,3883,13415
+1,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.156151617243414,0.00207946267447618,614,60600,5274,13415
+1,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.322824467554362,0.00313561860285934,614,60600,5274,13415
+1,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.511463098295997,0.00431098551543031,614,60600,5274,13415
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0714339522959499,0.00134040419834515,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0718775128670846,0.00219653245363309,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.0482267194558292,0.0035995425329222,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.120748637847699,0.000616809997549123,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.0507677470491774,0.00078421531522405,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.0503332105259206,0.0014738264501556,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.167995683765669,0.0026149619305822,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-1.74613233881202,0.801778430664308,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-1.7569888148473,1.31417383041534,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",1.1749887659086,2.13128071326009,618,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0372412914575745,0.00134272969261953,614,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.02684293870476,0.00226528608523729,614,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.0949747170168775,0.00361791038922601,614,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.0995469189076482,0.00060728405163661,614,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.0636124924609152,0.0007757391342143,614,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.0736465889559377,0.0014808086638776,614,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.191163390336978,0.00255751297569441,614,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-0.896843607985709,0.779248156300547,614,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-0.646286867179358,1.31409492141279,614,30225,16067,6101
+2,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",2.27796419949863,2.07020315215458,614,30225,16067,6101
+2,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0347637819563044,0.000562899134377837,618,61600,30568,14079
+2,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.106800319381628,0.00107120659726059,618,61600,30568,14079
+2,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.102599594764278,0.00151271724901498,618,61600,30568,14079
+2,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.250651993779635,0.00660946269568104,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.408377840833635,0.00842043680015229,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.209478654266619,0.0149583824840518,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.996599704150906,0.00255832289428059,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.755578947823484,0.00338764126576292,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.604301156021218,0.00538680418162067,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.795115442581472,0.0101442831152434,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-4.99964080024237,2.67497634270197,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-8.37497895521208,3.73788040718618,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-4.14608563224932,6.12523203057172,607,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.238081649996112,0.00657851131921618,603,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.376875054702666,0.00877265470514817,603,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.152668400910993,0.0148712254216142,603,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.979251742039156,0.00249079768391763,603,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.753952357309081,0.00333811544688229,603,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.622957423421527,0.00547647108340491,603,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.834686641395466,0.00988519460176339,603,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-4.69204329020008,2.59862868117609,603,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-7.60688511947302,3.77066866947535,603,6678,4571,1327
+2,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-2.96147377794838,5.78309245159352,603,6678,4571,1327
+2,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.0557860607808911,0.00162182355355366,618,61584,6769,14074
+2,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.0886223233572642,0.00268108236821316,618,61584,6769,14074
+2,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.187907819536892,0.00359803389162923,618,61584,6769,14074
+2,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.144291883916765,0.00600928625455393,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.175906709618806,0.0105732957721927,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.135323683323255,0.0151213812881092,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.659353494474781,0.00298165809477345,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.517661645791599,0.00323168598283014,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.486627045598987,0.00649075597478044,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.526465886016147,0.0104762436763822,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-3.25143264790282,3.05287491477245,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-3.98036157934528,5.49200870826686,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-3.04566855234892,7.79362685795238,606,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.117406825922586,0.00607872149208352,602,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.159062089444376,0.0105101525197351,602,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.1126891741086,0.0151941350645089,602,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.645862785306195,0.00295631943092038,602,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.531325286927495,0.00324012505216097,602,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.490700997887695,0.00641190715640937,602,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.53592656449966,0.0104576929585315,602,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-2.62853850947146,3.05043390102313,602,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-3.58059904964025,5.39879448235911,602,6196,3922,1203
+2,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-2.52132210454178,7.72034584979889,602,6196,3922,1203
+2,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.038265395160401,0.00158793351568834,618,61599,6263,14079
+2,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0627398866977867,0.00264449148996035,618,61599,6263,14079
+2,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.219103611361172,0.00395429317624259,618,61599,6263,14079
+2,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0646816266059481,0.000820080216772627,618,60600,15966,13415
+2,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.118406402098172,0.00139903777982506,618,60600,15966,13415
+2,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0392447322027021,0.00225811498036414,618,60600,15966,13415
+2,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.0242032437251853,0.0023548445783983,618,60600,4537,13415
+2,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",-0.0471155777502691,0.0034820888268874,618,60600,4537,13415
+2,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.110478955050183,0.00525605426829334,618,60600,4537,13415
+2,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",-0.00855236673530697,0.00250409643170424,618,60600,3883,13415
+2,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.00126279448443581,0.00432267098860825,618,60600,3883,13415
+2,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.157742050511263,0.00615384362906228,618,60600,3883,13415
+2,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.0633896333489172,0.0018913427820953,618,60600,5274,13415
+2,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.285291015787939,0.00298515831789959,618,60600,5274,13415
+2,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.454120789933953,0.00427013931609313,618,60600,5274,13415
+2,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.036185270424582,0.000823408978150195,614,60600,15966,13415
+2,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0734071942401267,0.00141204530889546,614,60600,15966,13415
+2,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",0.00544276726503758,0.00225089994475387,614,60600,15966,13415
+2,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",0.00127147991975357,0.00234505396236438,614,60600,4537,13415
+2,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",-0.00630422130035675,0.00356449149982729,614,60600,4537,13415
+2,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.150264072723709,0.00535962843515404,614,60600,4537,13415
+2,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",0.0119924060607743,0.00252428635656688,614,60600,3883,13415
+2,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0337076140293297,0.00435947999558688,614,60600,3883,13415
+2,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.190649706788853,0.00618049085748677,614,60600,3883,13415
+2,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.0924395257350297,0.00188759848267022,614,60600,5274,13415
+2,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.33096682532986,0.00294796800814329,614,60600,5274,13415
+2,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.49711520684953,0.00430336426523389,614,60600,5274,13415
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0621477660912256,0.00143388241759364,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0465715685529117,0.00214092400050797,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.0352152173270044,0.00369352384572357,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.115201831134197,0.000638527721274072,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.0543243504286465,0.000786157949953918,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.0695821173144288,0.00144484663395469,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.149697958531507,0.00264915087090416,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-1.51908993603962,0.857504731873485,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-1.13801338783975,1.27965175639105,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",0.85861093020837,2.19211469953175,618,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0296310303630957,0.00144483554864002,614,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.000779287622817757,0.00222058319885746,614,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.0825400004717086,0.00372627842348298,614,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.0944042797013547,0.000627934286760201,614,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.0658170409248284,0.000782485350720989,614,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.093652494324677,0.00146199019785799,614,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.174017504575287,0.00259742908384348,614,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-0.713523449836784,0.838315640273695,614,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-0.0187531529092899,1.28596783925775,614,30225,16067,6101
+3,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",1.98113664754858,2.13772166719152,614,30225,16067,6101
+3,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0311208403962183,0.000560265392725219,618,61600,30568,14079
+3,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.125292295472144,0.000989754093561842,618,61600,30568,14079
+3,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.120773429861961,0.00151591000814521,618,61600,30568,14079
+3,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.267902009163742,0.00675982478310724,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.371728013823922,0.00913416636023531,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.232399672516942,0.0153713755037839,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.99721833986393,0.00259318130339742,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.739668076940261,0.00349224650389346,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.640087500619828,0.00553390940453033,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.773746718110876,0.0105536412808169,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-5.35880501275952,2.7546861018306,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-7.57380796949533,3.97775462226318,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-4.61804934223796,6.37640294848013,607,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.249375814591562,0.00677436212875249,603,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.342754795946785,0.0095315900563863,603,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.179027216114241,0.0153518913732816,603,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.97883164683846,0.00254300846066332,603,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.74288455793381,0.00343788847327435,603,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.65474773177852,0.00560745660862692,603,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.809356009277369,0.010330817022033,603,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-4.92500207116892,2.68923277706112,603,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-6.87967738087002,4.02224365134156,603,6678,4571,1327
+3,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-3.49040712250971,6.06533972946241,603,6678,4571,1327
+3,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.0444299520119202,0.00169046451820121,618,61584,6769,14074
+3,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.0957103644022275,0.0026232550361729,618,61584,6769,14074
+3,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.191249794070881,0.0037297220718452,618,61584,6769,14074
+3,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.116252326628002,0.00581386940682821,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.164309560119251,0.0106874890661794,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.110860468471389,0.0158094104263578,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.646091252847621,0.00300958853638387,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.531928234972148,0.00310829148196548,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.484749555761953,0.00641129991787107,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.537222027309852,0.0108496219555943,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-2.61963658860926,2.95054919021233,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-3.7260311426937,5.56691679576658,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-2.49631414635823,8.13189013408109,606,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.0926633509793067,0.00586978593910393,602,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.144295702692646,0.0105870532672668,602,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.0980231377727607,0.0159405110518055,602,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.634272144448388,0.00297777233456073,602,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.543874675491387,0.00311967653701123,602,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.493519387990029,0.00630772483499366,602,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.538647012482292,0.0108545058096939,602,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-2.07442210816318,2.94248949974556,602,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-3.2522366795477,5.44201162564179,602,6196,3922,1203
+3,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-2.19599035878806,8.10425356844349,602,6196,3922,1203
+3,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.000307029407230154,0.00168200746895181,618,61599,6263,14079
+3,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0426953352601511,0.00264359038406842,618,61599,6263,14079
+3,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.190726431508515,0.00414425444930187,618,61599,6263,14079
+3,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0563022640424299,0.000827461312704227,618,60600,15966,13415
+3,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.119126152014956,0.00135060702294018,618,60600,15966,13415
+3,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.054575567506203,0.00227684507225462,618,60600,15966,13415
+3,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.0506635773878478,0.00245346464959646,618,60600,4537,13415
+3,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",-0.0313844275104577,0.00368554318287117,618,60600,4537,13415
+3,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.0987033729650534,0.00548140007703809,618,60600,4537,13415
+3,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",-0.0379473337650189,0.00261389580290098,618,60600,3883,13415
+3,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",-0.0178445700340345,0.0044975225419158,618,60600,3883,13415
+3,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.140591429665169,0.00647563922181106,618,60600,3883,13415
+3,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.102490655425672,0.00199941456070165,618,60600,5274,13415
+3,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.258290539797116,0.00308012671288453,618,60600,5274,13415
+3,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.472142763728264,0.00437295626104752,618,60600,5274,13415
+3,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0275001965062885,0.000830870339221713,614,60600,15966,13415
+3,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0722591924628053,0.00136445351741568,614,60600,15966,13415
+3,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",-0.0109567841097454,0.00228396648957775,614,60600,15966,13415
+3,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",-0.0249943603718036,0.00244132004549623,614,60600,4537,13415
+3,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",0.0109785838895234,0.00376656171397385,614,60600,4537,13415
+3,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.137891092837941,0.00556879636124638,614,60600,4537,13415
+3,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",-0.017622872692152,0.00263405868934586,614,60600,3883,13415
+3,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0149946035345148,0.00451109682793778,614,60600,3883,13415
+3,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.172799030953447,0.00648602346518405,614,60600,3883,13415
+3,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.132541897321954,0.00202360933038101,614,60600,5274,13415
+3,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.305828358519594,0.00304149812678958,614,60600,5274,13415
+3,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.514440388470837,0.00442304102997501,614,60600,5274,13415
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0492576363032395,0.00138609548330894,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0574234702783799,0.00209364261603772,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.0462813225786631,0.00350970873189415,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.11205451384313,0.000621256967187062,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.0638054467548801,0.000789679928612111,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.0558068433564002,0.0014285097680739,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.157389216358459,0.0025859768083093,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-1.20384009139509,0.828633652173054,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-1.40362620979246,1.25221306860716,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",1.12819277925,2.0808797953367,618,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0142362859491403,0.0013755365167507,614,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0117998614580721,0.00217391548625795,614,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.089788922645194,0.00352970269038606,614,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.0909530482475462,0.000609021309119655,614,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.0772187801766725,0.000777907064671513,614,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.079569353656173,0.00144451114014907,614,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.177556649332699,0.00252547429956798,614,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-0.342749155634536,0.797563202185001,614,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-0.28407501893698,1.26036482271742,614,30225,16067,6101
+4,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",2.15503098381605,2.02367655652298,614,30225,16067,6101
+4,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0298610468424398,0.000580626701960633,618,61600,30568,14079
+4,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.102677505863344,0.00100490342846151,618,61600,30568,14079
+4,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.102296419391386,0.00144661964365356,618,61600,30568,14079
+4,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.209754379381159,0.00678759515444128,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.357060488946861,0.00823488688178302,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.153071695741335,0.0158633051176047,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.969109478095557,0.00256381584803873,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.767587403922443,0.00345784311662377,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.626379988722721,0.00525052468496354,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.821990066346477,0.0106781417240061,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-4.19431924724969,2.75324792681915,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-7.3273779139318,3.63408608593149,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-3.02833497137367,6.41531636273562,607,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.19193494308633,0.00678320999962482,603,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.321764245797245,0.00867225546006557,603,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.101545798368235,0.0160089234202696,603,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.950484605089764,0.00252389758955241,603,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.769028215288822,0.0033883995609837,603,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.646562884185759,0.00533768861369149,603,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.854417230609999,0.0105242133768624,603,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-3.79019858697329,2.68081981797778,603,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-6.49771265537977,3.69679289784311,603,6678,4571,1327
+4,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-1.97196898887458,6.1723485141381,603,6678,4571,1327
+4,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.0722494253708323,0.00162022203973801,618,61584,6769,14074
+4,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.0956322427247248,0.00265356496626682,618,61584,6769,14074
+4,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.228618018991135,0.00361674046444508,618,61584,6769,14074
+4,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.125608745865443,0.00622291338740388,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.149577842005949,0.0101977886328856,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.114478411199244,0.0159756229131865,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.646845140125871,0.00301267578456288,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.523489009394708,0.0032857944347631,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.499956534337147,0.00635947167457045,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.534417279359988,0.0107072570565494,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-2.83359196560207,3.16745418991291,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-3.38500539097931,5.28753574531996,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-2.57863888243368,8.22277143823956,606,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.103953169249604,0.00628428411243074,602,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.130418132617561,0.0101453496987889,602,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.100362717181548,0.01611200499988,602,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.635478645876672,0.00298472138229373,602,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.534065114004329,0.0033040722659219,602,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.508253450008057,0.00626019099563618,602,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.537567127797428,0.0107314177262614,602,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-2.32999532715434,3.16029494236591,602,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-2.93337352268722,5.19083228781518,602,6196,3922,1203
+4,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-2.24844000545781,8.19180508607068,602,6196,3922,1203
+4,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.0290879734804912,0.00163704305454768,618,61599,6263,14079
+4,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0447486004958292,0.00282637668028948,618,61599,6263,14079
+4,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.196705379305967,0.00401399679991394,618,61599,6263,14079
+4,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0489657794611964,0.000814103763607003,618,60600,15966,13415
+4,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.110783353428573,0.00136399588129963,618,60600,15966,13415
+4,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0388808979828518,0.00217542795366424,618,60600,15966,13415
+4,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.00268688372043056,0.00238286493307468,618,60600,4537,13415
+4,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",-0.026435312106634,0.00337127578016221,618,60600,4537,13415
+4,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.147637152607621,0.00549711559930624,618,60600,4537,13415
+4,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",-0.0139372216454191,0.0026602965134364,618,60600,3883,13415
+4,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",-0.0123358656867561,0.0044137548277945,618,60600,3883,13415
+4,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.141839574344674,0.00629351048110286,618,60600,3883,13415
+4,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.131812278830673,0.00193064633288301,618,60600,5274,13415
+4,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.278772767186841,0.00305654456867755,618,60600,5274,13415
+4,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.469266458546522,0.00429930888276972,618,60600,5274,13415
+4,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0198324991145501,0.000809444309639149,614,60600,15966,13415
+4,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0646870268534201,0.00137744984216947,614,60600,15966,13415
+4,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",0.00475751562491096,0.0021841099673598,614,60600,15966,13415
+4,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",0.0233456492591168,0.00236783081634432,614,60600,4537,13415
+4,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",0.0149071260603924,0.00343049311007215,614,60600,4537,13415
+4,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.186987201842227,0.00558099769843101,614,60600,4537,13415
+4,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",0.00641244758043278,0.00269010566657281,614,60600,3883,13415
+4,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0205998049225577,0.00444970004657645,614,60600,3883,13415
+4,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.17371154663328,0.00631274095710375,614,60600,3883,13415
+4,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.162133865632909,0.00194276192716692,614,60600,5274,13415
+4,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.32551107869417,0.00302641403488077,614,60600,5274,13415
+4,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.511426180441534,0.00435924804800889,614,60600,5274,13415
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0861204211241342,0.0013272919250583,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0913989329754153,0.00217133962718151,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.0584971542143558,0.00361363433329568,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.127159396962531,0.000619606769499027,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.0427838792616099,0.00075389119840131,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.0376123242344724,0.0014865856527167,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.184473401578059,0.00257407124354281,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-2.10527442924661,0.794129838066486,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-2.23451101800038,1.29983708426283,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",1.42409254450615,2.13480057202391,618,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0512696067320534,0.00132143543922559,614,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0471771045473938,0.0022298929276017,614,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.107661927836591,0.00362053172385284,614,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.105626171548679,0.00060578121663658,614,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.0561497267673218,0.000747001426884276,614,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.0600995431395601,0.00149080522155727,614,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.209488644801775,0.00251151731703018,614,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-1.23482742481856,0.767167980963197,614,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-1.13616540273863,1.29484950167304,614,30225,16067,6101
+5,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",2.57994475125156,2.06578232198284,614,30225,16067,6101
+5,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0268640963185931,0.000580991918949895,618,61600,30568,14079
+5,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.113305379087792,0.001025095861928,618,61600,30568,14079
+5,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.120378437951039,0.0014941074769499,618,61600,30568,14079
+5,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.230470809731585,0.00678268832586778,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.351010695305976,0.0086998060516871,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.156868266342771,0.0161515989016224,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.974051697412776,0.00256847615851215,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.752635508768721,0.00345877202730191,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.637086081101496,0.00568945659887426,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.823273037086144,0.0110957815101516,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-4.6173658026022,2.76543993185868,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-7.18318814222904,3.82940847113323,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-3.09956769823405,6.52944518275847,607,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.214114841135426,0.00676225421610368,603,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.319283198230074,0.00914949425809547,603,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.102267297883563,0.0162205948195507,603,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.956197851784976,0.00252074090273541,603,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.753793624400988,0.00339697762319596,603,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.654598654958791,0.00576907435533695,603,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.85944262255798,0.0108687058212756,603,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-4.23551578206822,2.68857942283026,603,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-6.43138967438707,3.8915679532132,603,6678,4571,1327
+5,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-1.98157172041971,6.23259818603814,603,6678,4571,1327
+5,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.0446895402125103,0.00156521074674216,618,61584,6769,14074
+5,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.0905031457794219,0.00271664789105155,618,61584,6769,14074
+5,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.188518510346413,0.00357414367425735,618,61584,6769,14074
+5,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.139205902083923,0.0060357994673112,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.19658504210827,0.0102674352603549,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.090170395054647,0.0163188864504461,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.656657854280109,0.0029958501862468,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.519952604597848,0.00326714823537471,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.463625127711218,0.00605293703001739,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.568098503064257,0.0113195927873497,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-3.13725390343076,3.06820801014737,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-4.4635418577154,5.36661000686415,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-2.01849236647643,8.28200561177106,606,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.114858327432915,0.00615032603154545,602,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.177795767805523,0.0101858412431443,602,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.0743675865259408,0.0164749417415377,602,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.644325195294101,0.00297501995039287,602,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.532269164667208,0.00329743036937276,602,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.47088863273925,0.00595510278094529,602,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.571765772905756,0.0113111529073004,602,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-2.57183184882315,3.08840597449393,602,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-4.01364591390086,5.25913379677051,602,6196,3922,1203
+5,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-1.65600032876865,8.25661799351922,602,6196,3922,1203
+5,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.0370129628915512,0.00157467901787046,618,61599,6263,14079
+5,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0802637187141623,0.0027895618472426,618,61599,6263,14079
+5,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.163664582553335,0.0043185060490905,618,61599,6263,14079
+5,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.072653814897069,0.000810386180926493,618,60600,15966,13415
+5,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.137561440156059,0.00142560306690822,618,60600,15966,13415
+5,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0485942042568796,0.00223880380846478,618,60600,15966,13415
+5,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.0346754168712302,0.00233725049596187,618,60600,4537,13415
+5,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",-0.0266952888776409,0.00356931967341646,618,60600,4537,13415
+5,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.116488797272584,0.00522538634135293,618,60600,4537,13415
+5,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",-0.0143389960731392,0.00244163599975378,618,60600,3883,13415
+5,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.00636439158183269,0.00452333126467619,618,60600,3883,13415
+5,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.120283681315988,0.00652867357825042,618,60600,3883,13415
+5,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.0807334482902818,0.00201189141548246,618,60600,5274,13415
+5,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.245819250452901,0.00331074321917355,618,60600,5274,13415
+5,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.454857998060515,0.00405449021415058,618,60600,5274,13415
+5,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.043578307839504,0.000807797608372564,614,60600,15966,13415
+5,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0924054613047984,0.00143130327180241,614,60600,15966,13415
+5,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",-0.00267575495229095,0.00224268826398455,614,60600,15966,13415
+5,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",-0.00864118562772767,0.00232235008614695,614,60600,4537,13415
+5,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",0.0150643885522337,0.00365899513173626,614,60600,4537,13415
+5,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.157461289185418,0.00533133543633933,614,60600,4537,13415
+5,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",0.00643446346071639,0.00246775952120202,614,60600,3883,13415
+5,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0388657279970201,0.00458916640167277,614,60600,3883,13415
+5,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.153535709168986,0.00656580128382456,614,60600,3883,13415
+5,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.110579211036296,0.00203452474626058,614,60600,5274,13415
+5,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.291645045607488,0.00326733774739957,614,60600,5274,13415
+5,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.499409966553868,0.00410054963384274,614,60600,5274,13415
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0740436562232596,0.00136144173973147,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0591763509362852,0.00214527752776706,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.0505915484069275,0.00357478845352882,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.119247721590342,0.000643739372881605,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.0467148915824903,0.000747287417732141,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.0612787900927926,0.00147383183069343,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.168808368668988,0.00249237979289854,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-1.81000538714238,0.814515378736068,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-1.44617479568055,1.28281531630833,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",1.23255067162706,2.11652788887231,618,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0423249014061371,0.00135289385172402,614,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0190250456552493,0.00222627256271914,614,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.0932879165735891,0.00358960785684185,614,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.0998877875176295,0.000633644408638133,614,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.0590486545641327,0.000732719419670781,614,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.0815316095777177,0.00149584065244373,614,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.189875161386002,0.00242763015547775,614,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-1.01933284832436,0.785289305011391,614,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-0.457958551546522,1.29066721837438,614,30225,16067,6101
+6,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",2.23754839918033,2.05470435726182,614,30225,16067,6101
+6,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0230326560311515,0.000571543167732627,618,61600,30568,14079
+6,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.106972648915859,0.000983967677848194,618,61600,30568,14079
+6,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0928789479513869,0.00146697572883983,618,61600,30568,14079
+6,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.228908370602187,0.0066618790608728,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.312021968975313,0.00883413193697999,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.231583370233571,0.0160110988370631,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.974732829438832,0.00267405890937806,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.754792355434804,0.00333337326634957,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.675093846146216,0.00549865922342147,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.752226036760259,0.010628850722944,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-4.58398137640219,2.70469061600041,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-6.34190287589492,3.80249606729669,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-4.63982974479531,6.72966587225096,607,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.213711865420894,0.0066296002601103,603,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.280830964526734,0.00916396686717191,603,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.186457261687665,0.0161905997175435,603,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.958211865147784,0.00261140814638002,603,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.75612781439376,0.00327027957888394,603,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.692788174807004,0.00553088130752435,603,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.781863999380422,0.0105438413780103,603,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-4.22511972805402,2.62400057243395,603,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-5.61767650997914,3.81212992495573,603,6678,4571,1327
+6,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-3.66819385672761,6.50960588131068,603,6678,4571,1327
+6,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.0551860512249349,0.00162288728233251,618,61584,6769,14074
+6,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.0944169521406435,0.00261643002782197,618,61584,6769,14074
+6,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.206731768129436,0.00368348063725513,618,61584,6769,14074
+6,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.137057251977753,0.00648689110779167,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.185959662023766,0.0102893509407106,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.12120900551324,0.0154916464568442,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.657330482417275,0.00306126649511161,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.522743454298221,0.00334208715242172,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.474739545968956,0.0062685366296933,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.538302300999928,0.0106340402982507,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-3.08714100696749,3.29216799769267,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-4.21555355266968,5.35919906020106,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-2.72430622761768,7.94893201003902,606,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.111167465075167,0.00653933687742174,602,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.168085287535615,0.0102756378899413,602,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.106127335262769,0.0156813206792742,602,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.644841111414967,0.00303968848824207,602,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.536391639409366,0.00334097440672853,602,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.480884057134242,0.00618703437679217,602,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.54130744613552,0.0106732881454979,602,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-2.4874356499946,3.27660526747555,602,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-3.78903688344856,5.28727660947182,602,6196,3922,1203
+6,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-2.37304685007138,7.95106553701947,602,6196,3922,1203
+6,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.0212092170765254,0.00157729967493567,618,61599,6263,14079
+6,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0899419783770571,0.00278987301803012,618,61599,6263,14079
+6,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.171958087947193,0.00410285374347588,618,61599,6263,14079
+6,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0626133422944464,0.000834350921192622,618,60600,15966,13415
+6,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.112091113342584,0.0013668903317986,618,60600,15966,13415
+6,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0315242495521084,0.00224410206557542,618,60600,15966,13415
+6,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.0314799587984973,0.00234890293516476,618,60600,4537,13415
+6,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",-0.0150509290409397,0.00359956500201238,618,60600,4537,13415
+6,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.109333346918974,0.00556600827678502,618,60600,4537,13415
+6,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",-0.030033493411942,0.00265534449292468,618,60600,3883,13415
+6,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0140330139194,0.00439636713068217,618,60600,3883,13415
+6,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.114378194450877,0.00640892759404914,618,60600,3883,13415
+6,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.0642082924910935,0.00202922107455099,618,60600,5274,13415
+6,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.254461978452802,0.00307650915127095,618,60600,5274,13415
+6,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.433640330560045,0.00426306592049966,618,60600,5274,13415
+6,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0330334380759605,0.000832626889900793,614,60600,15966,13415
+6,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0685318226177396,0.00138758948991175,614,60600,15966,13415
+6,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",0.0124813589954193,0.00225652884818255,614,60600,15966,13415
+6,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",-0.0047219421448729,0.00234020468246653,614,60600,4537,13415
+6,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",0.0250205772501296,0.00367603665502555,614,60600,4537,13415
+6,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.148622206154296,0.00567100198282013,614,60600,4537,13415
+6,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",-0.00929085201339171,0.00268035194114781,614,60600,3883,13415
+6,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0450970799253246,0.00441178196529282,614,60600,3883,13415
+6,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.145878430369182,0.0064455350027969,614,60600,3883,13415
+6,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.0949150352880623,0.00204594384931891,614,60600,5274,13415
+6,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.298717936525552,0.00304501128001596,614,60600,5274,13415
+6,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.476076299686101,0.00433221069639816,614,60600,5274,13415
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0528545027170477,0.00137194122214682,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0741207261177898,0.00216571056670759,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.0712073636415194,0.00357459434475554,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.113727559036679,0.000634230674150271,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.061954619658717,0.000775934414506095,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.0411236302643868,0.00146402040649464,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.183480131686845,0.00257394607851229,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-1.29175820613261,0.820185762596167,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-1.81218256760787,1.2959767489847,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",1.73404956644732,2.11180304359036,618,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0219768867662443,0.00138194470682177,614,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0331734583577443,0.00223675498617537,614,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.115180578428648,0.00360311920678401,614,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.0944543039497614,0.000625869744205133,614,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.0732515113590794,0.000768535138623875,614,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.0624484572071435,0.00147230239296539,614,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.205546528756253,0.00250835232494968,614,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-0.529134204643023,0.801452777230419,614,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-0.798899310890688,1.29820650816202,614,30225,16067,6101
+7,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",2.76104365233734,2.0567468209364,614,30225,16067,6101
+7,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0213191571337912,0.000561650192144747,618,61600,30568,14079
+7,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0980145647321173,0.000970543862211251,618,61600,30568,14079
+7,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.107246038081393,0.00149790364842906,618,61600,30568,14079
+7,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.196676264691758,0.00663307791951081,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.295335969231196,0.00893299733447073,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.151827399158111,0.0154231925926076,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.954588263140401,0.0025355250184296,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.765688269758373,0.00343058483397659,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.671106356518818,0.00575147743787071,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.808720847924082,0.0105794177474519,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-3.94495352774252,2.70485447622734,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-6.02861313351661,3.88383417358023,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-3.02001202035329,6.30648944657324,607,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.184955215137692,0.00656659491259235,603,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.271243512802315,0.00934859361276728,603,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.101006768446064,0.0155332568277962,603,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.940025606297634,0.00248093328008463,603,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.765245585348427,0.00333726920108232,603,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.683859770690655,0.00582389267152562,603,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.844515957862097,0.0104040408597429,603,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-3.66133075921745,2.60732727543958,603,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-5.45052166710475,3.93135351848711,603,6678,4571,1327
+7,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-1.96893541114336,6.03587567083902,603,6678,4571,1327
+7,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.058404655839919,0.00166478410687331,618,61584,6769,14074
+7,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.101251880453157,0.00255936753132619,618,61584,6769,14074
+7,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.176249193138039,0.00384893496968325,618,61584,6769,14074
+7,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.098903480113844,0.006254949796224,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.145468877642064,0.0100273833263812,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.0906372597114392,0.0152762149567454,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.636084250472385,0.00304060202279158,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.538957743627856,0.00321825432593587,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.493241704237223,0.00624694225494871,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.547073991027759,0.0104428578995184,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-2.22978354475757,3.17948137848428,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-3.29979673611892,5.21944463237075,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-2.04112959900021,7.83723905488548,606,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.0742519585470073,0.006262507134314,602,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.133187302773965,0.00999092830445586,602,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.072394681685478,0.0153016720719912,602,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.624728312045299,0.00299176690164305,602,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.552297411330515,0.00322589089746203,602,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.494822668953579,0.00621040168561639,602,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.554108864501787,0.0103870798181771,602,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-1.66247204899465,3.14080977251197,602,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-3.00512940278562,5.1433084818682,602,6196,3922,1203
+7,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-1.62048115183461,7.73933625955276,602,6196,3922,1203
+7,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.0167994460882465,0.00156610060961962,618,61599,6263,14079
+7,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.079782781121529,0.00261285208811175,618,61599,6263,14079
+7,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.171933778671137,0.00409691753392971,618,61599,6263,14079
+7,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0463505637975904,0.0008196971592722,618,60600,15966,13415
+7,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.117493395778684,0.00136841699390965,618,60600,15966,13415
+7,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0285491789863995,0.00218698017698723,618,60600,15966,13415
+7,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.0148185621160358,0.00244380133642096,618,60600,4537,13415
+7,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.00679412491741197,0.00343915830158552,618,60600,4537,13415
+7,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.108974682407448,0.005437483525823,618,60600,4537,13415
+7,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",-0.00991427373188015,0.00245030153037831,618,60600,3883,13415
+7,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0257986476302552,0.00414048516193202,618,60600,3883,13415
+7,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.120261873567817,0.00629467609285841,618,60600,3883,13415
+7,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.105347837709161,0.00201030030759661,618,60600,5274,13415
+7,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.280840863182073,0.00310117219173924,618,60600,5274,13415
+7,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.461907890616383,0.00430808724900605,618,60600,5274,13415
+7,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0199707735817366,0.000823727907260634,614,60600,15966,13415
+7,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0737925898447078,0.00138088058959861,614,60600,15966,13415
+7,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",0.01513779442079,0.00219629461699669,614,60600,15966,13415
+7,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",0.00902168232732921,0.00241978725560265,614,60600,4537,13415
+7,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",0.0472556251290185,0.00351776279531154,614,60600,4537,13415
+7,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.148344374155713,0.0055193160774908,614,60600,4537,13415
+7,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",0.00830534888053572,0.00245763642011279,614,60600,3883,13415
+7,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0571246478143959,0.00415847633646994,614,60600,3883,13415
+7,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.152162613264841,0.00631440915876395,614,60600,3883,13415
+7,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.132705080667213,0.00201584303628645,614,60600,5274,13415
+7,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.325300293174699,0.00307335157890426,614,60600,5274,13415
+7,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.504437865660875,0.00434813978476761,614,60600,5274,13415
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0561822696577162,0.00134423880212913,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0809363045800823,0.00215446294573487,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.0452389246736078,0.00351835495279942,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.117842241553621,0.000622460563784335,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.0628028317972434,0.000753123320816444,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.038552436067157,0.00147255188705118,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.162162015032338,0.00249689220816434,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-1.37309655097796,0.803624983329785,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-1.97895994964891,1.28962463744828,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",1.10253823057382,2.0851436050646,618,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0216818325952036,0.00134345114248145,614,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0362971551790649,0.00224163036828383,614,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.0935830190393701,0.00356796603708103,614,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.0965190297347009,0.000615573220595036,614,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.0755989817631235,0.000740621551922682,614,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.0614959430702359,0.00149296511529717,614,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.186792346322567,0.00244844311448139,614,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-0.522029303400484,0.779081331530672,614,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-0.874189973769701,1.30144092079198,614,30225,16067,6101
+8,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",2.24517363217328,2.04326262636705,614,30225,16067,6101
+8,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0271704509874988,0.000539694764837228,618,61600,30568,14079
+8,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0977159922444396,0.00104928505249994,618,61600,30568,14079
+8,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0960251158259412,0.00148791771104945,618,61600,30568,14079
+8,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.246983021034694,0.00641612104557206,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.336534181142976,0.0085013380571397,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.168614153478077,0.0154369404308928,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.97844074170862,0.00251764606246691,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.741117922305275,0.00331758149566636,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.655251091269738,0.00537262875228501,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.816338110155572,0.0106293982812901,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-4.95584491956048,2.62614803207439,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-6.86059093169825,3.69618301876978,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-3.33402457511908,6.26290510374077,607,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.232773426986578,0.00639981948328232,603,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.298810215592994,0.00893000589388397,603,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.118807702254779,0.0155450107032176,603,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.960485879353475,0.00248251019579614,603,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.740401551011081,0.00325117913034566,603,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.678095359060204,0.00544541909196909,603,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.848059283465019,0.0104017510866995,603,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-4.61354175715187,2.55513609429177,603,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-5.99056069227724,3.74395178988389,603,6678,4571,1327
+8,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-2.30592012265062,6.01143116937917,603,6678,4571,1327
+8,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.0626177894061086,0.00166400369419513,618,61584,6769,14074
+8,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.111511276175648,0.00264544967509987,618,61584,6769,14074
+8,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.193778253308667,0.00371417208612684,618,61584,6769,14074
+8,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.12630696845584,0.00605168779181703,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.152712508144068,0.0102591351565554,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.153535143863412,0.0160278728049198,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.652354747843039,0.00305122077979963,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.52832289045298,0.0031329627545413,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.502400741012952,0.00622811639604745,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.501593203849027,0.0109069674059505,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-2.84490354367565,3.06841317744594,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-3.4517555194836,5.30171868281724,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-3.47072364511666,8.34558938541451,606,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.100872933547957,0.00609106193892177,602,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.13255244358407,0.0102311477502432,602,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.1393275039001,0.016145794152031,602,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.639614478296756,0.00302758549662644,602,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.541209103982972,0.0031303410030106,602,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.510312934680609,0.00614488277128962,602,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.503705864444216,0.0108884509610539,602,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-2.25726664158127,3.05013736173986,602,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-2.9786476902912,5.21993358702067,602,6196,3922,1203
+8,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-3.13364806394701,8.31100696368577,602,6196,3922,1203
+8,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.0531643794489508,0.001645184770635,618,61599,6263,14079
+8,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0832465150186265,0.00279386291125468,618,61599,6263,14079
+8,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.194509274319582,0.00408263584297729,618,61599,6263,14079
+8,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0532773709872432,0.000810850320955411,618,60600,15966,13415
+8,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.121439634764811,0.00144253401602771,618,60600,15966,13415
+8,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0380101078989777,0.0022036158107578,618,60600,15966,13415
+8,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.0224046102471752,0.00236627248332268,618,60600,4537,13415
+8,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.000958177701992606,0.0034953889731703,618,60600,4537,13415
+8,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.118531055447431,0.00538558813277686,618,60600,4537,13415
+8,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.0107915185984112,0.00258247445020522,618,60600,3883,13415
+8,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0326291003459643,0.00469058260565841,618,60600,3883,13415
+8,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.128930537187364,0.00656696648672523,618,60600,3883,13415
+8,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.1059272995329,0.00195860989522299,618,60600,5274,13415
+8,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.298145093898208,0.00320753990213446,618,60600,5274,13415
+8,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.480092860838948,0.00417786651077771,618,60600,5274,13415
+8,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0248533086143984,0.000813948281446004,614,60600,15966,13415
+8,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0762055662679647,0.00146459232092857,614,60600,15966,13415
+8,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",0.0056682320841004,0.00222401826371744,614,60600,15966,13415
+8,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",0.00261835101325648,0.00235380579308175,614,60600,4537,13415
+8,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",0.0421672751024833,0.00360479154807059,614,60600,4537,13415
+8,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.157835179525061,0.00551808823934345,614,60600,4537,13415
+8,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",0.0309316805275826,0.00259481037742218,614,60600,3883,13415
+8,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0653246985742736,0.00472241215273255,614,60600,3883,13415
+8,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.161219780567073,0.0066216696505631,614,60600,3883,13415
+8,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.135034729666799,0.00195571193114723,614,60600,5274,13415
+8,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.344441092622639,0.00316419107289822,614,60600,5274,13415
+8,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.522627301213527,0.00424990741891398,614,60600,5274,13415
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0677399046986967,0.00136131858182485,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.070332958255128,0.00212735983013827,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.0373739421182471,0.00350286407623757,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.120319097799322,0.000626323879427243,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.0539560467298055,0.000774070485336771,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.0514157083763949,0.00143193467764056,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.15693425286149,0.00245811993524475,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-1.65577988146995,0.814272046910666,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-1.71924428044971,1.27272532671444,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",0.910970055447957,2.07740266644953,618,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0334743258550438,0.00137249515530094,614,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0240529320789656,0.00222416067993287,614,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.0817185810041407,0.00354229368418648,614,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.0991437295264034,0.000620899332227324,614,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.066843332483927,0.000762092605945936,614,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.0759348385669714,0.00145636830609975,614,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.177977265254781,0.00241372684967454,614,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-0.80610357283486,0.796432551730137,614,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-0.579105651640299,1.29014167439549,614,30225,16067,6101
+9,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",1.96115877547828,2.0314714380599,614,30225,16067,6101
+9,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0251346054456264,0.000555724592407417,618,61600,30568,14079
+9,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.123011485858085,0.00100566674848996,618,61600,30568,14079
+9,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.116369429746951,0.00150165484979,618,61600,30568,14079
+9,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.226557876691122,0.0067907152323191,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.300854917640104,0.00923559473899297,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.136811131864853,0.0155946160026065,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.96272705034082,0.00267467998258978,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.745168959462568,0.00339343230788563,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.67395845747775,0.00557812679672733,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.831272891590273,0.0105491232351692,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-4.5542343991069,2.78193479488777,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-6.12785170718753,3.98023265662831,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-2.70434649098279,6.27576462702912,607,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.205570844789699,0.00673938986642362,603,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.269338948123389,0.00967544529537864,603,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.0843962123476352,0.0154820574748269,603,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.943955735635454,0.00262274222821882,603,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.749724562483974,0.0033083662672945,603,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.689587780244929,0.00566344321591379,603,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.864142785562084,0.0102189143339199,603,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-4.077932485486,2.6853145167154,603,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-5.40227844707107,4.03472038745295,603,6678,4571,1327
+9,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-1.63725309567591,5.93410659753684,603,6678,4571,1327
+9,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.0575505122342391,0.00160567661562187,618,61584,6769,14074
+9,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.116683303261852,0.00263534326079518,618,61584,6769,14074
+9,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.191367257905629,0.00385750535369808,618,61584,6769,14074
+9,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.093257978585628,0.00587853632677114,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.168666130542416,0.010163328729152,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.0565373909102486,0.016130987783468,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.634884745131352,0.00296630334087242,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.543303758176627,0.00318867625503391,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.469275155489236,0.0062068579669216,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.579359911997775,0.0112099499912371,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-2.10156158582795,2.98690571280869,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-3.8384055640263,5.33040992143244,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-1.26761279159464,8.17417821291803,606,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.0701067822824085,0.00588787097972415,602,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.148951998326864,0.0102166406642796,602,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.0409756122032287,0.0161934566829713,602,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.622929244325445,0.00294079784749416,602,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.554541113997525,0.00316707004444593,602,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.477651082749222,0.00618858055011336,602,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.582955666569936,0.0111787824244457,602,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-1.5695944974068,2.95319197965356,602,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-3.36914069960529,5.28996816660215,602,6196,3922,1203
+9,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-0.913724473438793,8.09975631795285,602,6196,3922,1203
+9,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.0405887120819188,0.00161877296203649,618,61599,6263,14079
+9,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0727652850328586,0.00278329445331155,618,61599,6263,14079
+9,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.19124437199598,0.00429175769079884,618,61599,6263,14079
+9,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.057063104609637,0.000805505516350356,618,60600,15966,13415
+9,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.129292133832592,0.00140450136460671,618,60600,15966,13415
+9,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0529178922773266,0.00224422613401422,618,60600,15966,13415
+9,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.0225834884152687,0.00226342767432224,618,60600,4537,13415
+9,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.00636784491319209,0.00354763431687548,618,60600,4537,13415
+9,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.131047210964311,0.00559071410838298,618,60600,4537,13415
+9,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.00791257007305732,0.00252331291869725,618,60600,3883,13415
+9,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.00797666051074549,0.00445494386119176,618,60600,3883,13415
+9,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.164650914304971,0.00643404815918315,618,60600,3883,13415
+9,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.101141700120376,0.00200664131444516,618,60600,5274,13415
+9,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.270934967759437,0.00317809044398,618,60600,5274,13415
+9,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.44547643289432,0.00440949984933151,618,60600,5274,13415
+9,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0293961076712182,0.000809344002676673,614,60600,15966,13415
+9,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0825364369776283,0.00142632145562854,614,60600,15966,13415
+9,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",-0.00983545205079235,0.00225708396579706,614,60600,15966,13415
+9,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",0.00271932844418039,0.00225210375886187,614,60600,4537,13415
+9,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",0.0500813363745705,0.00363480490126057,614,60600,4537,13415
+9,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.170867370675833,0.00569764308362527,614,60600,4537,13415
+9,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",0.0280221605719694,0.00255147886457046,614,60600,3883,13415
+9,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0420287810937019,0.00451197459239435,614,60600,3883,13415
+9,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.196502287021904,0.00649272939388113,614,60600,3883,13415
+9,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.130169894186863,0.00201630836781004,614,60600,5274,13415
+9,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.319220271166487,0.00314115969798223,614,60600,5274,13415
+9,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.487496182298035,0.00445248436885096,614,60600,5274,13415
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0542313707924377,0.00134087959130423,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.0860471119788593,0.00213727482243448,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Odds ratio","<1",0.044328322931335,0.00369587148927538,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent",">=4",0.118408749254801,0.00060405789699379,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","2 to <4",0.0652797931825826,0.000783888592481147,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","1 to <2",0.0341109207907713,0.00149641540733089,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Adjusted percent","<1",0.161837028469756,0.00267637009727854,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","2 to <4",-1.32534937480817,0.801622753088105,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","1 to <2",-2.10407455365116,1.27973000291362,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","A","Difference, percentage points","<1",1.08035323798514,2.19022613924253,618,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0231582606240887,0.00134641685155211,614,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.042898189035071,0.00221489246807662,614,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Odds ratio","<1",0.0869142774313473,0.00374722008512342,614,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent",">=4",0.0987317797361245,0.00059566028482852,614,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","2 to <4",0.0763853978387482,0.000773726187823192,614,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","1 to <2",0.057335562754346,0.00151125615203208,614,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Adjusted percent","<1",0.182579818619025,0.00263451185210466,614,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","2 to <4",-0.557584404909817,0.780858914643484,614,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","1 to <2",-1.03329485051901,1.28645559841234,614,30225,16067,6101
+10,"Diagnosis among symptomatic adults","Seasonal allergy","B","Difference, percentage points","<1",2.08556628054103,2.1470071743302,614,30225,16067,6101
+10,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0303204972518683,0.000551667711379775,618,61600,30568,14079
+10,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.102437061931011,0.00104842621590974,618,61600,30568,14079
+10,"Symptoms among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.108582254083072,0.00152561877852131,618,61600,30568,14079
+10,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","2 to <4",-0.17940461702588,0.00659530157666155,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","1 to <2",-0.271849921575755,0.00884488948352757,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","A","Odds ratio","<1",-0.149620960364608,0.0149237462933299,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent",">=4",0.945214053842968,0.00260376930956063,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","2 to <4",0.77296161069844,0.00338521963561165,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","1 to <2",0.684355180559036,0.00535498615160051,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","A","Adjusted percent","<1",0.801529752765589,0.0100596610521194,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","2 to <4",-3.59904666805931,2.68389745586377,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","1 to <2",-5.54416334244982,3.80482061725933,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","A","Difference, percentage points","<1",-2.98500528545093,6.1265293514298,607,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","2 to <4",-0.169758725218344,0.00658693812545308,603,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","1 to <2",-0.246451551191165,0.0092469007772215,603,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Odds ratio","<1",-0.0987201978194513,0.0149674384896558,603,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent",">=4",0.931088158218193,0.00254071006420651,603,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","2 to <4",0.770731975012221,0.00334699227611731,603,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","1 to <2",0.698413027637335,0.00542828343868085,603,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Adjusted percent","<1",0.837786615746372,0.0098768849494507,603,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","2 to <4",-3.36167836919981,2.61324835001427,603,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","1 to <2",-4.94601709461141,3.84703273666871,603,6678,4571,1327
+10,"Diagnosis among symptomatic adults","Eczema","B","Difference, percentage points","<1",-1.92971500278072,5.84020681880239,603,6678,4571,1327
+10,"Symptoms among all eligible adults","Eczema","A","Odds ratio","2 to <4",0.0330039326168723,0.00165319559631789,618,61584,6769,14074
+10,"Symptoms among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.111323206729719,0.00261702910786975,618,61584,6769,14074
+10,"Symptoms among all eligible adults","Eczema","A","Odds ratio","<1",0.189677393621702,0.00381970064425606,618,61584,6769,14074
+10,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","2 to <4",-0.109347585155404,0.00611007612802287,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","1 to <2",-0.180716414387633,0.0105797502261137,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","A","Odds ratio","<1",-0.152417885150111,0.0153785817166671,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent",">=4",0.652201038641421,0.00309445338436001,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","2 to <4",0.544817948596299,0.00311875864261652,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","1 to <2",0.474756015356337,0.00633924529230626,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","A","Adjusted percent","<1",0.50253422874866,0.0104576415509276,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","2 to <4",-2.45738082581501,3.08410945748226,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","1 to <2",-4.09974682273518,5.51746512755804,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","A","Difference, percentage points","<1",-3.44515908696427,7.99990185363188,606,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","2 to <4",-0.0849157069793746,0.00622428553243593,602,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","1 to <2",-0.162135389109452,0.0105529100687984,602,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Odds ratio","<1",-0.134531396091372,0.0155534641400298,602,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent",">=4",0.639692723147425,0.00307766942245743,602,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","2 to <4",0.556851875700548,0.00315208216382545,602,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","1 to <2",0.481543858420004,0.00625491302802189,602,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Adjusted percent","<1",0.508462057768106,0.010474851587769,602,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","2 to <4",-1.8960184324599,3.10315243126204,602,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","1 to <2",-3.65716288300785,5.43501742811372,602,6196,3922,1203
+10,"Diagnosis among symptomatic adults","Food allergy","B","Difference, percentage points","<1",-3.02381211877616,7.98653827283555,602,6196,3922,1203
+10,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","2 to <4",0.0216921648094385,0.00174516539706539,618,61599,6263,14079
+10,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0797565051255313,0.00272865905232939,618,61599,6263,14079
+10,"Symptoms among all eligible adults","Food allergy","A","Odds ratio","<1",0.229696428173719,0.00409127410011998,618,61599,6263,14079
+10,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","2 to <4",-0.0513639570112114,0.000822244295733233,618,60600,15966,13415
+10,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","1 to <2",-0.128349924758317,0.00138568342398825,618,60600,15966,13415
+10,"Disease among all eligible adults","Seasonal allergy","A","Odds ratio","<1",-0.0489228693335751,0.00228908243680048,618,60600,15966,13415
+10,"Disease among all eligible adults","Eczema","A","Odds ratio","2 to <4",-0.0351490289409575,0.00234403652398805,618,60600,4537,13415
+10,"Disease among all eligible adults","Eczema","A","Odds ratio","1 to <2",0.0220143910715836,0.0034928154771138,618,60600,4537,13415
+10,"Disease among all eligible adults","Eczema","A","Odds ratio","<1",0.119805746800035,0.00555458487938564,618,60600,4537,13415
+10,"Disease among all eligible adults","Food allergy","A","Odds ratio","2 to <4",-0.0159348069028594,0.00267904441488463,618,60600,3883,13415
+10,"Disease among all eligible adults","Food allergy","A","Odds ratio","1 to <2",0.0098451037200075,0.00452688638370947,618,60600,3883,13415
+10,"Disease among all eligible adults","Food allergy","A","Odds ratio","<1",0.150719608567535,0.00643873927469953,618,60600,3883,13415
+10,"Disease among all eligible adults","Current asthma","A","Odds ratio","2 to <4",0.0752882782476306,0.0018834814277259,618,60600,5274,13415
+10,"Disease among all eligible adults","Current asthma","A","Odds ratio","1 to <2",0.275584141848312,0.00286515150498602,618,60600,5274,13415
+10,"Disease among all eligible adults","Current asthma","A","Odds ratio","<1",0.477473895865346,0.00444066774425294,618,60600,5274,13415
+10,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","2 to <4",-0.0237725895790245,0.000823311541761107,614,60600,15966,13415
+10,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","1 to <2",-0.0832096763064735,0.0013985011834027,614,60600,15966,13415
+10,"Disease among all eligible adults","Seasonal allergy","B","Odds ratio","<1",-0.00483958437391099,0.00231777430998273,614,60600,15966,13415
+10,"Disease among all eligible adults","Eczema","B","Odds ratio","2 to <4",-0.00999224084619406,0.0023303169143882,614,60600,4537,13415
+10,"Disease among all eligible adults","Eczema","B","Odds ratio","1 to <2",0.0638518915893485,0.00357948503213939,614,60600,4537,13415
+10,"Disease among all eligible adults","Eczema","B","Odds ratio","<1",0.160028423334087,0.00566559408171379,614,60600,4537,13415
+10,"Disease among all eligible adults","Food allergy","B","Odds ratio","2 to <4",0.00349083340727035,0.00270372714921592,614,60600,3883,13415
+10,"Disease among all eligible adults","Food allergy","B","Odds ratio","1 to <2",0.0419761367755893,0.00454381144762735,614,60600,3883,13415
+10,"Disease among all eligible adults","Food allergy","B","Odds ratio","<1",0.183320636572342,0.00647034932608596,614,60600,3883,13415
+10,"Disease among all eligible adults","Current asthma","B","Odds ratio","2 to <4",0.103852845715513,0.00188989280366866,614,60600,5274,13415
+10,"Disease among all eligible adults","Current asthma","B","Odds ratio","1 to <2",0.321748228942732,0.00281619752089128,614,60600,5274,13415
+10,"Disease among all eligible adults","Current asthma","B","Odds ratio","<1",0.520360143981246,0.00448860628813068,614,60600,5274,13415

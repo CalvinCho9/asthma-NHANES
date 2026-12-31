@@ -1,0 +1,161 @@
+"period","group","n","characteristic","level","measure","denominator","count","estimate"
+"2001-06","Included",12927,"Age, years","","Mean",12927,NA,49.1881333642763
+"2001-06","Included",12927,"Sex","Male","Percent among known",12927,6207,48.0157809236482
+"2001-06","Included",12927,"Sex","Female","Percent among known",12927,6720,51.9842190763518
+"2001-06","Included",12927,"Sex","Missing","Percent of all",12927,0,0
+"2001-06","Included",12927,"Race/ethnicity","Non-Hispanic White","Percent among known",12927,6788,52.5102498646244
+"2001-06","Included",12927,"Race/ethnicity","Non-Hispanic Black","Percent among known",12927,2567,19.8576622572909
+"2001-06","Included",12927,"Race/ethnicity","Mexican American","Percent among known",12927,2646,20.4687862613135
+"2001-06","Included",12927,"Race/ethnicity","Other Hispanic","Percent among known",12927,440,3.40372862999923
+"2001-06","Included",12927,"Race/ethnicity","Other race or multiracial","Percent among known",12927,486,3.75957298677187
+"2001-06","Included",12927,"Race/ethnicity","Missing","Percent of all",12927,0,0
+"2001-06","Included",12927,"Education","Less than 9th grade","Percent among known",12915,1745,13.511420828494
+"2001-06","Included",12927,"Education","9th through 11th grade","Percent among known",12915,1977,15.3077816492451
+"2001-06","Included",12927,"Education","High school or GED","Percent among known",12915,3088,23.9101819589624
+"2001-06","Included",12927,"Education","Some college or AA","Percent among known",12915,3558,27.5493612078978
+"2001-06","Included",12927,"Education","College graduate or above","Percent among known",12915,2547,19.7212543554007
+"2001-06","Included",12927,"Education","Missing","Percent of all",12927,12,0.0928289626363425
+"2001-06","Included",12927,"Income","High","Percent among known",12927,2432,18.8133364276321
+"2001-06","Included",12927,"Income","Middle","Percent among known",12927,8176,63.2474665428947
+"2001-06","Included",12927,"Income","Low","Percent among known",12927,2319,17.9391970294732
+"2001-06","Included",12927,"Income","Missing","Percent of all",12927,0,0
+"2007-12","Included",14641,"Age, years","","Mean",14641,NA,49.4630831227374
+"2007-12","Included",14641,"Sex","Male","Percent among known",14641,7156,48.8764428659245
+"2007-12","Included",14641,"Sex","Female","Percent among known",14641,7485,51.1235571340755
+"2007-12","Included",14641,"Sex","Missing","Percent of all",14641,0,0
+"2007-12","Included",14641,"Race/ethnicity","Non-Hispanic White","Percent among known",14641,6779,46.3014821391981
+"2007-12","Included",14641,"Race/ethnicity","Non-Hispanic Black","Percent among known",14641,2980,20.3538009698791
+"2007-12","Included",14641,"Race/ethnicity","Mexican American","Percent among known",14641,2190,14.957994672495
+"2007-12","Included",14641,"Race/ethnicity","Other Hispanic","Percent among known",14641,1466,10.0129772556519
+"2007-12","Included",14641,"Race/ethnicity","Other race or multiracial","Percent among known",14641,1226,8.37374496277577
+"2007-12","Included",14641,"Race/ethnicity","Missing","Percent of all",14641,0,0
+"2007-12","Included",14641,"Education","Less than 9th grade","Percent among known",14628,1624,11.1019961717255
+"2007-12","Included",14641,"Education","9th through 11th grade","Percent among known",14628,2283,15.6070549630845
+"2007-12","Included",14641,"Education","High school or GED","Percent among known",14628,3317,22.6756904566585
+"2007-12","Included",14641,"Education","Some college or AA","Percent among known",14628,4154,28.3975936560022
+"2007-12","Included",14641,"Education","College graduate or above","Percent among known",14628,3250,22.2176647525294
+"2007-12","Included",14641,"Education","Missing","Percent of all",14641,13,0.0887917491974592
+"2007-12","Included",14641,"Income","High","Percent among known",14641,2503,17.0958267877877
+"2007-12","Included",14641,"Income","Middle","Percent among known",14641,8805,60.1393347448945
+"2007-12","Included",14641,"Income","Low","Percent among known",14641,3333,22.7648384673178
+"2007-12","Included",14641,"Income","Missing","Percent of all",14641,0,0
+"2013-18","Included",13962,"Age, years","","Mean",13962,NA,49.8919209282337
+"2013-18","Included",13962,"Sex","Male","Percent among known",13962,6706,48.0303681421
+"2013-18","Included",13962,"Sex","Female","Percent among known",13962,7256,51.9696318579
+"2013-18","Included",13962,"Sex","Missing","Percent of all",13962,0,0
+"2013-18","Included",13962,"Race/ethnicity","Non-Hispanic White","Percent among known",13962,5410,38.7480303681421
+"2013-18","Included",13962,"Race/ethnicity","Non-Hispanic Black","Percent among known",13962,2889,20.6918779544478
+"2013-18","Included",13962,"Race/ethnicity","Mexican American","Percent among known",13962,1990,14.252972353531
+"2013-18","Included",13962,"Race/ethnicity","Other Hispanic","Percent among known",13962,1413,10.1203266007735
+"2013-18","Included",13962,"Race/ethnicity","Other race or multiracial","Percent among known",13962,2260,16.1867927231056
+"2013-18","Included",13962,"Race/ethnicity","Missing","Percent of all",13962,0,0
+"2013-18","Included",13962,"Education","Less than 9th grade","Percent among known",13953,1222,8.75797319572852
+"2013-18","Included",13962,"Education","9th through 11th grade","Percent among known",13953,1651,11.8325808069949
+"2013-18","Included",13962,"Education","High school or GED","Percent among known",13953,3185,22.8266322654626
+"2013-18","Included",13962,"Education","Some college or AA","Percent among known",13953,4396,31.5057693685946
+"2013-18","Included",13962,"Education","College graduate or above","Percent among known",13953,3499,25.0770443632194
+"2013-18","Included",13962,"Education","Missing","Percent of all",13962,9,0.0644606789858186
+"2013-18","Included",13962,"Income","High","Percent among known",13962,2449,17.5404669818078
+"2013-18","Included",13962,"Income","Middle","Percent among known",13962,8534,61.1230482738863
+"2013-18","Included",13962,"Income","Low","Percent among known",13962,2979,21.336484744306
+"2013-18","Included",13962,"Income","Missing","Percent of all",13962,0,0
+"2021-23","Included",4995,"Age, years","","Mean",4995,NA,53.9467467467467
+"2021-23","Included",4995,"Sex","Male","Percent among known",4995,2224,44.5245245245245
+"2021-23","Included",4995,"Sex","Female","Percent among known",4995,2771,55.4754754754755
+"2021-23","Included",4995,"Sex","Missing","Percent of all",4995,0,0
+"2021-23","Included",4995,"Race/ethnicity","Non-Hispanic White","Percent among known",4995,3028,60.6206206206206
+"2021-23","Included",4995,"Race/ethnicity","Non-Hispanic Black","Percent among known",4995,567,11.3513513513514
+"2021-23","Included",4995,"Race/ethnicity","Mexican American","Percent among known",4995,324,6.48648648648649
+"2021-23","Included",4995,"Race/ethnicity","Other Hispanic","Percent among known",4995,480,9.60960960960961
+"2021-23","Included",4995,"Race/ethnicity","Other race or multiracial","Percent among known",4995,596,11.9319319319319
+"2021-23","Included",4995,"Race/ethnicity","Missing","Percent of all",4995,0,0
+"2021-23","Included",4995,"Education","Less than 9th grade","Percent among known",4994,209,4.18502202643172
+"2021-23","Included",4995,"Education","9th through 11th grade","Percent among known",4994,375,7.50901081297557
+"2021-23","Included",4995,"Education","High school or GED","Percent among known",4994,1021,20.4445334401282
+"2021-23","Included",4995,"Education","Some college or AA","Percent among known",4994,1536,30.7569082899479
+"2021-23","Included",4995,"Education","College graduate or above","Percent among known",4994,1853,37.1045254305166
+"2021-23","Included",4995,"Education","Missing","Percent of all",4995,1,0.02002002002002
+"2021-23","Included",4995,"Income","High","Percent among known",4995,1281,25.6456456456456
+"2021-23","Included",4995,"Income","Middle","Percent among known",4995,2955,59.1591591591592
+"2021-23","Included",4995,"Income","Low","Percent among known",4995,759,15.1951951951952
+"2021-23","Included",4995,"Income","Missing","Percent of all",4995,0,0
+"2001-06","Excluded",2504,"Age, years","","Mean",2504,NA,52.5415335463259
+"2001-06","Excluded",2504,"Sex","Male","Percent among known",2504,1134,45.2875399361022
+"2001-06","Excluded",2504,"Sex","Female","Percent among known",2504,1370,54.7124600638978
+"2001-06","Excluded",2504,"Sex","Missing","Percent of all",2504,0,0
+"2001-06","Excluded",2504,"Race/ethnicity","Non-Hispanic White","Percent among known",2504,1254,50.0798722044728
+"2001-06","Excluded",2504,"Race/ethnicity","Non-Hispanic Black","Percent among known",2504,562,22.444089456869
+"2001-06","Excluded",2504,"Race/ethnicity","Mexican American","Percent among known",2504,455,18.1709265175719
+"2001-06","Excluded",2504,"Race/ethnicity","Other Hispanic","Percent among known",2504,103,4.11341853035144
+"2001-06","Excluded",2504,"Race/ethnicity","Other race or multiracial","Percent among known",2504,130,5.19169329073482
+"2001-06","Excluded",2504,"Race/ethnicity","Missing","Percent of all",2504,0,0
+"2001-06","Excluded",2504,"Education","Less than 9th grade","Percent among known",2472,407,16.4644012944984
+"2001-06","Excluded",2504,"Education","9th through 11th grade","Percent among known",2472,419,16.9498381877023
+"2001-06","Excluded",2504,"Education","High school or GED","Percent among known",2472,627,25.3640776699029
+"2001-06","Excluded",2504,"Education","Some college or AA","Percent among known",2472,594,24.0291262135922
+"2001-06","Excluded",2504,"Education","College graduate or above","Percent among known",2472,425,17.1925566343042
+"2001-06","Excluded",2504,"Education","Missing","Percent of all",2504,32,1.2779552715655
+"2001-06","Excluded",2504,"Income","High","Percent among known",1498,269,17.9572763684913
+"2001-06","Excluded",2504,"Income","Middle","Percent among known",1498,967,64.5527369826435
+"2001-06","Excluded",2504,"Income","Low","Percent among known",1498,262,17.4899866488652
+"2001-06","Excluded",2504,"Income","Missing","Percent of all",2504,1006,40.1757188498403
+"2007-12","Excluded",3072,"Age, years","","Mean",3072,NA,51.3606770833333
+"2007-12","Excluded",3072,"Sex","Male","Percent among known",3072,1500,48.828125
+"2007-12","Excluded",3072,"Sex","Female","Percent among known",3072,1572,51.171875
+"2007-12","Excluded",3072,"Sex","Missing","Percent of all",3072,0,0
+"2007-12","Excluded",3072,"Race/ethnicity","Non-Hispanic White","Percent among known",3072,999,32.51953125
+"2007-12","Excluded",3072,"Race/ethnicity","Non-Hispanic Black","Percent among known",3072,824,26.8229166666667
+"2007-12","Excluded",3072,"Race/ethnicity","Mexican American","Percent among known",3072,523,17.0247395833333
+"2007-12","Excluded",3072,"Race/ethnicity","Other Hispanic","Percent among known",3072,410,13.3463541666667
+"2007-12","Excluded",3072,"Race/ethnicity","Other race or multiracial","Percent among known",3072,316,10.2864583333333
+"2007-12","Excluded",3072,"Race/ethnicity","Missing","Percent of all",3072,0,0
+"2007-12","Excluded",3072,"Education","Less than 9th grade","Percent among known",3058,508,16.6121648136037
+"2007-12","Excluded",3072,"Education","9th through 11th grade","Percent among known",3058,554,18.1164159581426
+"2007-12","Excluded",3072,"Education","High school or GED","Percent among known",3058,740,24.1988227599738
+"2007-12","Excluded",3072,"Education","Some college or AA","Percent among known",3058,750,24.5258338783519
+"2007-12","Excluded",3072,"Education","College graduate or above","Percent among known",3058,506,16.5467625899281
+"2007-12","Excluded",3072,"Education","Missing","Percent of all",3072,14,0.455729166666667
+"2007-12","Excluded",3072,"Income","High","Percent among known",1391,214,15.3846153846154
+"2007-12","Excluded",3072,"Income","Middle","Percent among known",1391,802,57.6563623292595
+"2007-12","Excluded",3072,"Income","Low","Percent among known",1391,375,26.9590222861251
+"2007-12","Excluded",3072,"Income","Missing","Percent of all",3072,1681,54.7200520833333
+"2013-18","Excluded",3095,"Age, years","","Mean",3095,NA,50.6794830371567
+"2013-18","Excluded",3095,"Sex","Male","Percent among known",3095,1501,48.497576736672
+"2013-18","Excluded",3095,"Sex","Female","Percent among known",3095,1594,51.502423263328
+"2013-18","Excluded",3095,"Sex","Missing","Percent of all",3095,0,0
+"2013-18","Excluded",3095,"Race/ethnicity","Non-Hispanic White","Percent among known",3095,860,27.7867528271405
+"2013-18","Excluded",3095,"Race/ethnicity","Non-Hispanic Black","Percent among known",3095,784,25.3311793214863
+"2013-18","Excluded",3095,"Race/ethnicity","Mexican American","Percent among known",3095,507,16.3812600969305
+"2013-18","Excluded",3095,"Race/ethnicity","Other Hispanic","Percent among known",3095,380,12.2778675282714
+"2013-18","Excluded",3095,"Race/ethnicity","Other race or multiracial","Percent among known",3095,564,18.2229402261712
+"2013-18","Excluded",3095,"Race/ethnicity","Missing","Percent of all",3095,0,0
+"2013-18","Excluded",3095,"Education","Less than 9th grade","Percent among known",3079,400,12.9912309191296
+"2013-18","Excluded",3095,"Education","9th through 11th grade","Percent among known",3079,454,14.7450470932121
+"2013-18","Excluded",3095,"Education","High school or GED","Percent among known",3079,679,22.0526144852225
+"2013-18","Excluded",3095,"Education","Some college or AA","Percent among known",3079,844,27.4114972393634
+"2013-18","Excluded",3095,"Education","College graduate or above","Percent among known",3079,702,22.7996102630724
+"2013-18","Excluded",3095,"Education","Missing","Percent of all",3095,16,0.516962843295638
+"2013-18","Excluded",3095,"Income","High","Percent among known",1212,207,17.0792079207921
+"2013-18","Excluded",3095,"Income","Middle","Percent among known",1212,706,58.2508250825082
+"2013-18","Excluded",3095,"Income","Low","Percent among known",1212,299,24.6699669966997
+"2013-18","Excluded",3095,"Income","Missing","Percent of all",3095,1883,60.8400646203554
+"2021-23","Excluded",2814,"Age, years","","Mean",2814,NA,53.0621890547264
+"2021-23","Excluded",2814,"Sex","Male","Percent among known",2814,1264,44.9182658137882
+"2021-23","Excluded",2814,"Sex","Female","Percent among known",2814,1550,55.0817341862118
+"2021-23","Excluded",2814,"Sex","Missing","Percent of all",2814,0,0
+"2021-23","Excluded",2814,"Race/ethnicity","Non-Hispanic White","Percent among known",2814,1527,54.2643923240938
+"2021-23","Excluded",2814,"Race/ethnicity","Non-Hispanic Black","Percent among known",2814,428,15.2096659559346
+"2021-23","Excluded",2814,"Race/ethnicity","Mexican American","Percent among known",2814,221,7.85358919687278
+"2021-23","Excluded",2814,"Race/ethnicity","Other Hispanic","Percent among known",2814,300,10.6609808102345
+"2021-23","Excluded",2814,"Race/ethnicity","Other race or multiracial","Percent among known",2814,338,12.0113717128643
+"2021-23","Excluded",2814,"Race/ethnicity","Missing","Percent of all",2814,0,0
+"2021-23","Excluded",2814,"Education","Less than 9th grade","Percent among known",2789,164,5.88024381498745
+"2021-23","Excluded",2814,"Education","9th through 11th grade","Percent among known",2789,291,10.4338472570814
+"2021-23","Excluded",2814,"Education","High school or GED","Percent among known",2789,728,26.1025457153101
+"2021-23","Excluded",2814,"Education","Some college or AA","Percent among known",2789,834,29.903191107924
+"2021-23","Excluded",2814,"Education","College graduate or above","Percent among known",2789,772,27.680172104697
+"2021-23","Excluded",2814,"Education","Missing","Percent of all",2814,25,0.888415067519545
+"2021-23","Excluded",2814,"Income","High","Percent among known",1494,335,22.4230254350736
+"2021-23","Excluded",2814,"Income","Middle","Percent among known",1494,874,58.5006693440428
+"2021-23","Excluded",2814,"Income","Low","Percent among known",1494,285,19.0763052208835
+"2021-23","Excluded",2814,"Income","Missing","Percent of all",2814,1320,46.908315565032

@@ -1,0 +1,49 @@
+"year","income_group","condition","adults_with_reported_income","cases","adults_with_known_outcome","missing_outcome"
+"2021","<1","Current asthma",2099,281,2092,7
+"2021","1 to <2","Current asthma",3812,383,3808,4
+"2021","2 to <4","Current asthma",6483,522,6475,8
+"2021",">=4","Current asthma",10178,737,10161,17
+"2021","<1","Diagnosed seasonal allergy",2099,543,2096,3
+"2021","1 to <2","Diagnosed seasonal allergy",3812,904,3804,8
+"2021","2 to <4","Diagnosed seasonal allergy",6483,1698,6469,14
+"2021",">=4","Diagnosed seasonal allergy",10178,3053,10156,22
+"2021","<1","Diagnosed eczema",2099,181,2092,7
+"2021","1 to <2","Diagnosed eczema",3812,250,3806,6
+"2021","2 to <4","Diagnosed eczema",6483,475,6474,9
+"2021",">=4","Diagnosed eczema",10178,819,10158,20
+"2021","<1","Diagnosed food allergy",2099,156,2093,6
+"2021","1 to <2","Diagnosed food allergy",3812,241,3807,5
+"2021","2 to <4","Diagnosed food allergy",6483,407,6478,5
+"2021",">=4","Diagnosed food allergy",10178,673,10170,8
+"2024","<1","Current asthma",2596,366,2587,9
+"2024","1 to <2","Current asthma",4293,426,4288,5
+"2024","2 to <4","Current asthma",7414,626,7403,11
+"2024",">=4","Current asthma",10852,849,10842,10
+"2024","<1","Diagnosed seasonal allergy",2596,685,2589,7
+"2024","1 to <2","Diagnosed seasonal allergy",4293,1063,4287,6
+"2024","2 to <4","Diagnosed seasonal allergy",7414,1976,7399,15
+"2024",">=4","Diagnosed seasonal allergy",10852,3030,10830,22
+"2024","<1","Diagnosed eczema",2596,198,2592,4
+"2024","1 to <2","Diagnosed eczema",4293,346,4287,6
+"2024","2 to <4","Diagnosed eczema",7414,547,7406,8
+"2024",">=4","Diagnosed eczema",10852,883,10833,19
+"2024","<1","Diagnosed food allergy",2596,207,2591,5
+"2024","1 to <2","Diagnosed food allergy",4293,291,4290,3
+"2024","2 to <4","Diagnosed food allergy",7414,468,7412,2
+"2024",">=4","Diagnosed food allergy",10852,720,10841,11
+"Pooled","<1","Current asthma",4695,647,4679,16
+"Pooled","1 to <2","Current asthma",8105,809,8096,9
+"Pooled","2 to <4","Current asthma",13897,1148,13878,19
+"Pooled",">=4","Current asthma",21030,1586,21003,27
+"Pooled","<1","Diagnosed seasonal allergy",4695,1228,4685,10
+"Pooled","1 to <2","Diagnosed seasonal allergy",8105,1967,8091,14
+"Pooled","2 to <4","Diagnosed seasonal allergy",13897,3674,13868,29
+"Pooled",">=4","Diagnosed seasonal allergy",21030,6083,20986,44
+"Pooled","<1","Diagnosed eczema",4695,379,4684,11
+"Pooled","1 to <2","Diagnosed eczema",8105,596,8093,12
+"Pooled","2 to <4","Diagnosed eczema",13897,1022,13880,17
+"Pooled",">=4","Diagnosed eczema",21030,1702,20991,39
+"Pooled","<1","Diagnosed food allergy",4695,363,4684,11
+"Pooled","1 to <2","Diagnosed food allergy",8105,532,8097,8
+"Pooled","2 to <4","Diagnosed food allergy",13897,875,13890,7
+"Pooled",">=4","Diagnosed food allergy",21030,1393,21011,19

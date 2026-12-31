@@ -1,0 +1,94 @@
+"group","weighting","characteristic","level","measure","n","unweighted_count","estimate"
+"High","Component-weighted","Age, years","","Mean among observed",8665,NA,48.9830758222649
+"High","Component-weighted","Age, years","Missing","Percent",8665,0,0
+"High","Component-weighted","BMI, kg/m²","","Mean among observed",8579,NA,28.2234437778092
+"High","Component-weighted","BMI, kg/m²","Missing","Percent",8665,86,0.853391019901781
+"High","Component-weighted","Eosinophils, cells/µL","","Mean among observed",8665,NA,189.657724366104
+"High","Component-weighted","Eosinophils, cells/µL","Missing","Percent",8665,0,0
+"High","Component-weighted","Sex","Male","Percent",8665,4465,52.0903808740982
+"High","Component-weighted","Sex","Female","Percent",8665,4200,47.9096191259017
+"High","Component-weighted","Sex","Missing","Percent",8665,0,0
+"High","Component-weighted","Race/ethnicity","Non-Hispanic White","Percent",8665,5430,82.3308025834414
+"High","Component-weighted","Race/ethnicity","Non-Hispanic Black","Percent",8665,1149,5.31602126765114
+"High","Component-weighted","Race/ethnicity","Mexican American","Percent",8665,549,2.47146196598918
+"High","Component-weighted","Race/ethnicity","Other Hispanic","Percent",8665,412,2.56173473760753
+"High","Component-weighted","Race/ethnicity","Other race or multiracial","Percent",8665,1125,7.31997944531048
+"High","Component-weighted","Race/ethnicity","Missing","Percent",8665,0,0
+"High","Component-weighted","Education","Less than 9th grade","Percent",8665,84,0.535694059361169
+"High","Component-weighted","Education","9th through 11th grade","Percent",8665,266,2.62914274891412
+"High","Component-weighted","Education","High school or GED","Percent",8665,1074,13.3064627618985
+"High","Component-weighted","Education","Some college or AA","Percent",8665,2278,25.8632647087724
+"High","Component-weighted","Education","College graduate or above","Percent",8665,4963,57.6654357210536
+"High","Component-weighted","Education","Missing","Percent",8665,0,0
+"High","Component-weighted","Birthplace","US-born","Percent",8665,7139,89.1380663652887
+"High","Component-weighted","Birthplace","Born outside 50 states and DC","Percent",8665,1524,10.8436030035288
+"High","Component-weighted","Birthplace","Missing","Percent",8665,2,0.0183306311823324
+"High","Component-weighted","Smoking","Never","Percent",8665,5431,62.5590100814159
+"High","Component-weighted","Smoking","Former","Percent",8665,2369,26.6676525728121
+"High","Component-weighted","Smoking","Current","Percent",8665,862,10.7444553257028
+"High","Component-weighted","Smoking","Missing","Percent",8665,3,0.028882020068838
+"High","Component-weighted","Current asthma","No","Percent",8665,8047,92.7121701099604
+"High","Component-weighted","Current asthma","Yes","Percent",8665,618,7.28782989003931
+"High","Component-weighted","Current asthma","Missing","Percent",8665,0,0
+"Middle","Component-weighted","Age, years","","Mean among observed",28470,NA,47.6197250383313
+"Middle","Component-weighted","Age, years","Missing","Percent",28470,0,0
+"Middle","Component-weighted","BMI, kg/m²","","Mean among observed",27970,NA,29.1968686736243
+"Middle","Component-weighted","BMI, kg/m²","Missing","Percent",28470,500,1.40358518573066
+"Middle","Component-weighted","Eosinophils, cells/µL","","Mean among observed",28470,NA,200.439683787633
+"Middle","Component-weighted","Eosinophils, cells/µL","Missing","Percent",28470,0,0
+"Middle","Component-weighted","Sex","Male","Percent",28470,13728,47.6024081628492
+"Middle","Component-weighted","Sex","Female","Percent",28470,14742,52.3975918371507
+"Middle","Component-weighted","Sex","Missing","Percent",28470,0,0
+"Middle","Component-weighted","Race/ethnicity","Non-Hispanic White","Percent",28470,13575,67.7762109525283
+"Middle","Component-weighted","Race/ethnicity","Non-Hispanic Black","Percent",28470,5584,10.9182479161503
+"Middle","Component-weighted","Race/ethnicity","Mexican American","Percent",28470,4396,8.29805666168673
+"Middle","Component-weighted","Race/ethnicity","Other Hispanic","Percent",28470,2274,5.57147515406486
+"Middle","Component-weighted","Race/ethnicity","Other race or multiracial","Percent",28470,2641,7.43600931556987
+"Middle","Component-weighted","Race/ethnicity","Missing","Percent",28470,0,0
+"Middle","Component-weighted","Education","Less than 9th grade","Percent",28470,2670,5.1370651481983
+"Middle","Component-weighted","Education","9th through 11th grade","Percent",28470,3823,10.5570640430058
+"Middle","Component-weighted","Education","High school or GED","Percent",28470,7189,27.3763775924003
+"Middle","Component-weighted","Education","Some college or AA","Percent",28470,9191,34.4826656968252
+"Middle","Component-weighted","Education","College graduate or above","Percent",28470,5574,22.379679238866
+"Middle","Component-weighted","Education","Missing","Percent",28470,23,0.0671482807047615
+"Middle","Component-weighted","Birthplace","US-born","Percent",28470,21554,83.8218684963438
+"Middle","Component-weighted","Birthplace","Born outside 50 states and DC","Percent",28470,6912,16.1631026115649
+"Middle","Component-weighted","Birthplace","Missing","Percent",28470,4,0.0150288920910893
+"Middle","Component-weighted","Smoking","Never","Percent",28470,15373,53.1306388961942
+"Middle","Component-weighted","Smoking","Former","Percent",28470,7523,25.6106551784201
+"Middle","Component-weighted","Smoking","Current","Percent",28470,5557,21.2281410830988
+"Middle","Component-weighted","Smoking","Missing","Percent",28470,17,0.0305648422870427
+"Middle","Component-weighted","Current asthma","No","Percent",28470,26211,91.8154615148648
+"Middle","Component-weighted","Current asthma","Yes","Percent",28470,2259,8.18453848513516
+"Middle","Component-weighted","Current asthma","Missing","Percent",28470,0,0
+"Low","Component-weighted","Age, years","","Mean among observed",9390,NA,42.4061664415449
+"Low","Component-weighted","Age, years","Missing","Percent",9390,0,0
+"Low","Component-weighted","BMI, kg/m²","","Mean among observed",9180,NA,29.3066824845601
+"Low","Component-weighted","BMI, kg/m²","Missing","Percent",9390,210,2.09463743295562
+"Low","Component-weighted","Eosinophils, cells/µL","","Mean among observed",9390,NA,206.461228341219
+"Low","Component-weighted","Eosinophils, cells/µL","Missing","Percent",9390,0,0
+"Low","Component-weighted","Sex","Male","Percent",9390,4100,42.7703866914352
+"Low","Component-weighted","Sex","Female","Percent",9390,5290,57.2296133085643
+"Low","Component-weighted","Sex","Missing","Percent",9390,0,0
+"Low","Component-weighted","Race/ethnicity","Non-Hispanic White","Percent",9390,3000,45.7064349412701
+"Low","Component-weighted","Race/ethnicity","Non-Hispanic Black","Percent",9390,2270,18.9679185087594
+"Low","Component-weighted","Race/ethnicity","Mexican American","Percent",9390,2205,16.2838386077585
+"Low","Component-weighted","Race/ethnicity","Other Hispanic","Percent",9390,1113,10.8865000538995
+"Low","Component-weighted","Race/ethnicity","Other race or multiracial","Percent",9390,802,8.15530788831198
+"Low","Component-weighted","Race/ethnicity","Missing","Percent",9390,0,0
+"Low","Component-weighted","Education","Less than 9th grade","Percent",9390,2046,14.8198181815204
+"Low","Component-weighted","Education","9th through 11th grade","Percent",9390,2197,22.2284429542996
+"Low","Component-weighted","Education","High school or GED","Percent",9390,2348,28.7106699636231
+"Low","Component-weighted","Education","Some college or AA","Percent",9390,2175,26.742229172575
+"Low","Component-weighted","Education","College graduate or above","Percent",9390,612,7.37972034179561
+"Low","Component-weighted","Education","Missing","Percent",9390,12,0.119119386185984
+"Low","Component-weighted","Birthplace","US-born","Percent",9390,6122,72.4987662164289
+"Low","Component-weighted","Birthplace","Born outside 50 states and DC","Percent",9390,3263,27.4610594933325
+"Low","Component-weighted","Birthplace","Missing","Percent",9390,5,0.040174290238097
+"Low","Component-weighted","Smoking","Never","Percent",9390,4594,47.7163497177728
+"Low","Component-weighted","Smoking","Former","Percent",9390,1771,16.9272903791467
+"Low","Component-weighted","Smoking","Current","Percent",9390,3009,35.1437268459576
+"Low","Component-weighted","Smoking","Missing","Percent",9390,16,0.212633057122599
+"Low","Component-weighted","Current asthma","No","Percent",9390,8335,87.9436787047397
+"Low","Component-weighted","Current asthma","Yes","Percent",9390,1055,12.0563212952598
+"Low","Component-weighted","Current asthma","Missing","Percent",9390,0,0

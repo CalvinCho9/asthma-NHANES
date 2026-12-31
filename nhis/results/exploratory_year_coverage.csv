@@ -1,0 +1,8 @@
+"year","current_asthma","seasonal_allergy","eczema","food_allergy","all_four","allergy_description_found","codebook"
+2019,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2019/Adult-codebook.pdf"
+2020,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2020/Adult-codebook.pdf"
+2021,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,"https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2021/Adult-codebook.pdf"
+2022,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2022/Adult-codebook.pdf"
+2023,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2023/Adult-codebook.pdf"
+2024,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,"https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2024/Adult-codebook.pdf"
+2025,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf"

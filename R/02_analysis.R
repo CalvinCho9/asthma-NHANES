@@ -1,0 +1,53 @@
+source("R/common.R")
+source("R/cohort.R")
+source("R/estimators.R")
+source("R/imputation.R")
+source("R/report.R")
+need_packages(c("curl", "xml2", "haven", "survey", "ggplot2", "ragg"))
+options(survey.lonely.psu = "adjust", survey.adjust.domain.lonely = TRUE)
+
+checkpoint <- file.path(results_dir, "feasibility.csv")
+if (!file.exists(checkpoint)) stop("Run R/01_feasibility.R and review the feasibility table first.")
+cohort <- build_cohort()
+approved_counts <- utils::read.csv(checkpoint)
+if (!isTRUE(all.equal(feasibility_table(cohort$data), approved_counts))) {
+  stop("Current source files do not reproduce the feasibility table. Rerun feasibility and review.")
+}
+data <- cohort$data
+design <- make_design(data, years)
+historical_design <- make_design(data, historical_years)
+eligible <- subset(design, eligible)
+historical <- subset(historical_design, eligible)
+stopifnot(nrow(eligible$variables) == sum(data$positive_weight & data$eligible))
+
+write_result(cohort$audit, "codebook_audit")
+write_result(participant_flow(data), "participant_flow")
+write_result(missingness_table(data), "exclusion_reasons")
+write_result(specimen_flow_2021(data), "specimen_flow_2021")
+write_result(comparison_table(data), "included_excluded_characteristics")
+table_one <- do.call(rbind, lapply(income_levels, function(level) {
+  domain <- subset(eligible, income == level)
+  characteristics(domain$variables, level, "Component-weighted", domain)
+}))
+write_result(table_one, "table1_weighted_characteristics")
+write_result(prevalence_table(eligible), "prevalence")
+
+message("Fitting complete-case survey models")
+models <- fit_models(eligible, "2001-23")
+historical_models <- fit_models(historical, "2001-18")
+models <- Map(rbind, models, historical_models)
+message("Running 20 missing-income imputations per analysis window")
+imputed <- impute_income(design, "2001-23", seed = 20261230)
+historical_imputed <- impute_income(historical_design, "2001-18", seed = 20261231)
+mi_ratios <- rbind(imputed$odds_ratios, historical_imputed$odds_ratios)
+models$odds_ratios <- rbind(models$odds_ratios, mi_ratios[names(models$odds_ratios)])
+models$model_counts$missing_income_imputed <- 0L
+models$model_counts$imputations <- 0L
+models$model_counts <- rbind(models$model_counts, imputed$counts, historical_imputed$counts)
+write_result(mi_ratios, "imputed_odds_ratios")
+write_result(rbind(imputed$draws, historical_imputed$draws), "imputation_draws")
+equipment <- equipment_check(design)
+for (name in names(models)) write_result(models[[name]], name)
+for (name in names(equipment)) write_result(equipment[[name]], name)
+write_figures()
+writeLines(capture.output(sessionInfo()), file.path(results_dir, "session_info.txt"))
